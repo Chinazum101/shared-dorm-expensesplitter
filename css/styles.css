@@ -13,6 +13,11 @@
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --sketch: "Patrick Hand", "Segoe Print", "Comic Sans MS", cursive;
 }
+footer{
+  background-color:#2b1070;
+  color:white;
+  font:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
 * {
   box-sizing: border-box;
 }
