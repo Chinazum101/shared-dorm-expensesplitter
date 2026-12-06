@@ -18,9 +18,10 @@ footer{
   color:white;
   font:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   border-radius: 12px;
-  font-size: 12px;
+  font-size: 10px;
   text-align: center;
-  padding: 6px;
+  padding: 10px;
+  box-shadow: 0 4px 8px black;
 }
 * {
   box-sizing: border-box;
